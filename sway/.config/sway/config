@@ -234,6 +234,7 @@ for_window [app_id="com.onepassword.OnePassword"] floating enable, resize set 70
 for_window [app_id="nm-connection-editor"] floating enable, resize set 700 700, move position center
 for_window [app_id="galculator"] floating enable, resize set 700 700, move position center
 for_window [app_id="mpv"] floating enable, resize set 1280 720, move position center
+for_window [app_id="app.zen_browser.zen" title="— Little Zen$"] floating enable, resize set 1280 800, move position center
 # sxiv is XWayland, so it matches on class rather than app_id
 for_window [class="Sxiv"] floating enable, resize set 1280 720, move position center
 
