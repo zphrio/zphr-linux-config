@@ -17,6 +17,13 @@ trap cleanup EXIT
 
 cd "$REPO"
 
+CURRENT_BRANCH=$(git symbolic-ref --quiet --short HEAD || true)
+if [ "$CURRENT_BRANCH" != "main" ]; then
+    notify-send -u critical "Dotfiles sync skipped" \
+        "Repo is on '${CURRENT_BRANCH:-detached HEAD}', not main — switch back to main"
+    exit 1
+fi
+
 git fetch origin main
 
 LOCAL=$(git rev-parse HEAD)

@@ -35,6 +35,7 @@ The repository only allows squash merges. The PR title becomes the commit subjec
 
 ## Workflow
 
+- Keep this working tree checked out on `main`. Do not commit or switch to feature branches here, because `scripts/dotfiles-sync.sh` runs against the checked-out branch. Use a separate worktree for exploratory branches, and switch back to `main` when done.
 - Research and verify before applying config changes — check docs or man pages rather than guessing option names or syntax.
 - Only commit and push when explicitly asked.
 
